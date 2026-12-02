@@ -230,3 +230,68 @@ This entry is written on 2026-12-02 from owner-supplied test/commit/push outputs
 - Verify the exact five-file append-only diff and historical-prefix preservation; report local verification evidence.
 - Request separate explicit owner authorization before Git stage, commit or push.
 - Do not modify backend, runtime routes, database, payment, infrastructure, other projects or these documents beyond this approved addendum.
+
+## 2026-12-02 — DEV-057 Offline Verification and Chat Migration
+
+### Purpose
+Record the latest evidence-based development checkpoint
+before migration to a new ChatGPT conversation.
+Older changelog entries remain historical and unchanged.
+
+### Git-Backed Development
+- Repository: Nimonsany/qatar-maintenance-marketplace.
+- Branch: main.
+- Last observed HEAD:
+  817a4ea1f0dbbd0ceb820393129cfd3dfe77b0ea.
+- Repository contains 21 Go source files and 27 Go tests.
+- Backend HTTP foundation and GET /health are present.
+- Marketplace booking routes are not registered in main.go.
+- Production authentication and durable booking persistence
+  are not demonstrated by the reviewed application wiring.
+
+### Historical Development Evidence
+Owner-provided artifacts and conversation records include:
+- DEV-028: Independent provisioning release review.
+- DEV-029/030: Release and authorization preparation.
+- DEV-032/033: Filesystem preparation and directory setup.
+- DEV-034/035: Lock and incident-journal work.
+- DEV-037/039/040: Integration and broker preparation.
+- DEV-041/042: IPC lifecycle and socket access preparation.
+- DEV-045/047: IPC identity and controlled runtime preparation.
+- DEV-053: Historical reboot verification, 18/18 PASS.
+- DEV-055: Offline broker preparation, 127/127 PASS.
+- DEV-056: Independent offline integration audit.
+- DEV-057: Broker-to-provisioning adapter preparation.
+
+Historical records and artifact presence do not establish
+fresh runtime verification of every intermediate task.
+
+### Latest DEV-057 Evidence
+- Mode: SANDBOX_PREPARATION_ONLY.
+- Independent offline adversarial tests: 146/146 PASS.
+- ZIP integrity and manifest verification: PASS.
+- Readiness: OFFLINE_PASS_LIVE_NO_GO.
+- DEV-057 archive SHA256:
+  49b284ccff09703602ca55a73ae52a3c01dd15e2ccd1207a4a038f821fbf0367
+- DEV-057 is external to the committed source repository.
+- The offline evidence does not authorize live execution.
+
+### Outstanding Release Gates
+- Critical findings F01-F03 remain live NO-GO.
+- High findings F04-F09 remain live NO-GO.
+- F10-F11 require further runtime assurance.
+- No production release, root broker activation,
+  live IPC service or PostgreSQL DDL is authorized.
+- Preserve fail-closed manual recovery requirements.
+
+### Conversation Migration Status
+- PROJECT_MASTER.md: verified append-only PASS.
+- PROJECT_STATE.md: verified append-only PASS.
+- DECISIONS.md: verified append-only PASS.
+- CHANGELOG.md: verification pending.
+- HANDOFF.md: pending.
+- No Git staging, commit or push authorized.
+- DEV-058: NOT AUTHORIZED.
+- Next action: finish documentation verification,
+  then obtain separate approval for Git operations
+  and complete a new-chat recovery test.

@@ -311,3 +311,118 @@ Read the five source-of-truth documents and treat this latest checkpoint as curr
 - Verify the exact five-file append-only diff and historical-prefix preservation; report local verification evidence.
 - Request separate explicit owner authorization before Git stage, commit or push.
 - Do not modify backend, runtime routes, database, payment, infrastructure, other projects or these documents beyond this approved addendum.
+
+## 2026-12-02 — DEV-057 New Chat Recovery Handoff
+
+### Project Identity and Workflow
+- Project: Qatar Maintenance Hybrid Marketplace.
+- Private repository: Nimonsany/qatar-maintenance-marketplace.
+- Local path: /home/nimon/Projects/qatar-maintenance-marketplace.
+- Branch: main.
+- Work mode: Chat Mode, one verified step at a time.
+- Preserve owner approval gates and historical records.
+
+### Latest Known Git Checkpoint
+- Last owner-reported local HEAD:
+  817a4ea1f0dbbd0ceb820393129cfd3dfe77b0ea
+- Last Git-backed development checkpoint: DEV-025
+  foundation preparation.
+- At last baseline check, local HEAD and local
+  origin/main tracking reference matched.
+- Direct fresh GitHub server SHA verification is pending.
+- The DEV-057 artifact is external to the Git repository.
+
+### Actual Backend Source Review
+- 21 Go source files and 27 Go test files inventoried.
+- HTTP server, configuration, logging, lifecycle,
+  request middleware and GET /health are implemented.
+- The main router registers GET /health and fallback.
+- Marketplace booking routes are not registered.
+- Existing domain, authorization, identity, transaction
+  and persistence packages are not all wired into
+  the executable application's startup path.
+- No current runtime or production test execution
+  was performed during this migration audit.
+
+### Historical Evidence and Offline Artifacts
+- Historical project.md conversation log is available.
+- DEV-053: historical reboot verification, 18/18 PASS.
+- DEV-055: historical offline broker tests, 127/127 PASS.
+- DEV-056: independent offline integration audit.
+- DEV-057: broker adapter integration preparation.
+- Earlier development ZIP artifacts are separate from
+  Git-committed source and must be assessed individually.
+- A file's presence does not itself prove a successful
+  runtime deployment, test execution or authorization.
+
+### DEV-057 Verified Offline Checkpoint
+- Mode: SANDBOX_PREPARATION_ONLY.
+- Readiness: OFFLINE_PASS_LIVE_NO_GO.
+- Owner-reported independent tests: 146/146 PASS.
+- ZIP integrity and manifest checks: PASS.
+- DEV-057 archive SHA256:
+  49b284ccff09703602ca55a73ae52a3c01dd15e2ccd1207a4a038f821fbf0367
+- DEV-056 audit source SHA256:
+  ce57cdb09a9a41e47055696a2806d791c26fde5cb88951d4dcf2684ad38730c5
+- The DEV-057 artifact is preparation only.
+- Do not run its adapter as a privileged service.
+
+### Security and Operational Restrictions
+- F01-F03: critical live integration blockers.
+- F04-F09: high live integration blockers.
+- F10-F11: remaining runtime assurance limitations.
+- Real peer authentication, lock FD lifecycle, executor
+  attestation, total time budgets, durable journal,
+  SQL privilege separation, systemd isolation and
+  PostgreSQL catalog ACL verification require proof.
+- No root execution, live IPC activation, PostgreSQL DDL,
+  production release or new backend work is authorized.
+- Do not automatically retry, resume, remove locks,
+  delete journals or destroy DEV-035 incident evidence.
+- Any uncertain runtime state requires manual review.
+
+### Preserved Project Governance
+- DEC-001 through DEC-005 remain unchanged.
+- Historical Phase 0.0: COMPLETE, 11/11 PASS.
+- Historical original Phase 0.1 approval evidence gap
+  must remain recorded.
+- Later prospective approval is not retrospective.
+- Phase 0.1 has not been marked complete.
+- DEV-058: NOT AUTHORIZED.
+
+### Five-Document Migration
+- Authoritative documents:
+  docs/PROJECT_MASTER.md
+  docs/PROJECT_STATE.md
+  docs/DECISIONS.md
+  docs/CHANGELOG.md
+  docs/HANDOFF.md
+- First four migration addenda were owner-verified.
+- This HANDOFF.md addendum requires final verification.
+- The five-file migration remains local and uncommitted
+  until a separately authorized Git operation.
+- No Git stage, commit or push is authorized yet.
+
+### Instructions for the New Chat
+1. Treat this as a recovery test, not BUILD authorization.
+2. Read all five authoritative Markdown documents.
+3. Use the newest dated checkpoints for active status.
+4. Distinguish Git-backed code from external offline ZIPs.
+5. Check historical approvals against the actual records.
+6. Check repository SHA and exact working-tree status.
+7. Verify DEV-057 artifact SHA256 and offline-only mode.
+8. Confirm all live and production NO-GO boundaries.
+9. Identify the last completed task and next authorized
+   action without inventing intervening milestones.
+10. Do not modify code, documents, Git, database,
+    services, sockets or infrastructure during recovery.
+
+### Next Authorized Action
+- Finish HANDOFF.md append-only verification.
+- Run five-file historical-preservation and Git-scope
+  checks without writing to the repository.
+- Request separate owner authorization for any
+  subsequent Git staging, commit or GitHub push.
+- After an approved continuity backup, perform the
+  new-chat recovery test.
+- Do not begin DEV-058 without new explicit approval.

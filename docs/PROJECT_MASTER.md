@@ -206,3 +206,61 @@ This latest section supersedes older 'current' snapshots operationally while pre
 - Verify the exact five-file append-only diff and historical-prefix preservation; report local verification evidence.
 - Request separate explicit owner authorization before Git stage, commit or push.
 - Do not modify backend, runtime routes, database, payment, infrastructure, other projects or these documents beyond this approved addendum.
+
+## 2026-12-02 — DEV-057 Conversation Migration Addendum
+
+### Purpose
+Preserve project continuity before starting a new ChatGPT
+conversation. This addendum does not amend the original
+project objective, business scope, technology proposals,
+or approved decisions DEC-001 through DEC-005.
+
+### Latest Evidence-Based Milestone
+- Latest owner-reported completed task: DEV-057.
+- Scope: Offline broker-to-provisioning integration contract.
+- Mode: SANDBOX_PREPARATION_ONLY.
+- Independent offline adversarial tests: 146/146 PASS,
+  according to owner-provided local terminal output.
+- Artifact manifest integrity and archive SHA256: PASS,
+  according to owner-provided verification output.
+- Readiness: OFFLINE_PASS_LIVE_NO_GO.
+- Production, privileged runtime and PostgreSQL DDL: NO-GO.
+
+### Repository and Artifact Separation
+- Private repository: Nimonsany/qatar-maintenance-marketplace.
+- Branch: main.
+- Last observed local HEAD:
+  817a4ea1f0dbbd0ceb820393129cfd3dfe77b0ea.
+- At the last Git check, the working tree was clean and
+  local main matched local origin/main tracking reference.
+- A fresh direct GitHub server HEAD verification was not
+  performed during this migration review.
+- DEV-057 artifact is stored separately under ~/Downloads.
+- DEV-057 is not represented as a Git-committed milestone.
+
+### Preserved Security Boundaries
+- All DEV-057 runtime and release switches remain disabled.
+- No permission for root broker, socket, lock, journal,
+  systemd activation, PostgreSQL DDL or production launch.
+- Real kernel authentication, executor attestation,
+  broker lock lifetime and crash durability remain unverified.
+- Qatar legal eligibility and payment operating permissions
+  remain subject to separate verification and approval.
+
+### Historical Evidence Limitation
+Previous documentation contains the DEV-012 checkpoint.
+The local Git baseline includes later foundation work.
+Additional offline DEV artifacts were inventoried, but
+not every intermediate milestone was individually audited.
+Do not infer missing approvals or test results.
+
+### Conversation Continuity Rule
+Before beginning any new development task:
+1. Read all five authoritative continuity documents.
+2. Read the newest dated checkpoint as the active status.
+3. Verify the relevant Git and artifact evidence.
+4. Confirm unresolved security findings and release gates.
+5. Complete the new-chat recovery test.
+6. Obtain separate explicit authorization for further work.
+
+This addendum creates no new BUILD approval.

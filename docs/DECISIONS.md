@@ -185,3 +185,64 @@ Status addendum ONLY. No new numbered decision is created; DEC-001, DEC-002, DEC
 - Verify the exact five-file append-only diff and historical-prefix preservation; report local verification evidence.
 - Request separate explicit owner authorization before Git stage, commit or push.
 - Do not modify backend, runtime routes, database, payment, infrastructure, other projects or these documents beyond this approved addendum.
+
+## 2026-12-02 — DEV-057 Migration Governance Addendum
+
+### Preserved Approved Decisions
+- DEC-001 through DEC-005 remain APPROVED and unchanged.
+- Chat Mode: one verified task at a time.
+- Preserve five authoritative continuity documents.
+- Protect existing projects, databases and services.
+- New development requires explicit owner authorization.
+- ChatGPT provides guidance; independent review may be used.
+
+### Historical Approval Boundary
+- Historical Phase 0.0: COMPLETE, 11/11 PASS.
+- Original Phase 0.1 formal approval evidence was not
+  recorded in the older five documents.
+- Later prospective owner approval is preserved as a
+  later declaration, not retrospective authorization.
+- Phase 0.1 is not marked complete.
+
+### DEV-057 Evidence, Not Production Approval
+- DEV-057 is an offline broker integration preparation task.
+- Mode: SANDBOX_PREPARATION_ONLY.
+- Independent adversarial tests: 146/146 PASS.
+- Readiness: OFFLINE_PASS_LIVE_NO_GO.
+- Archive integrity and manifest verification: PASS.
+- No DEV-057 privileged runtime release is approved.
+
+### Unresolved Security Gates
+- F01-F03: critical live broker integration blockers.
+- F04-F09: high runtime and SQL security blockers.
+- F10-F11: remaining offline assurance limitations.
+- Kernel peer authentication, broker-held lock FD,
+  trusted executor attestation, timeout accounting,
+  journal durability, privilege separation, systemd
+  deployment and actual PostgreSQL ACL verification
+  require further independent evidence and approval.
+
+### Recovery and Fail-Closed Rules
+- No automatic retry or resume after uncertain execution.
+- No automatic lock or journal deletion.
+- Preserve existing incident and DEV-035 evidence.
+- Any recovery requires a separately reviewed plan.
+- Do not activate root, live socket, SQL execution,
+  PostgreSQL DDL or production infrastructure.
+
+### Authorization Status
+- DEV-058: NOT AUTHORIZED.
+- New backend development: NOT AUTHORIZED.
+- Git staging, commit and push for this migration:
+  NOT AUTHORIZED.
+- Owner authorization covers append-only editing of the
+  five continuity Markdown files, one at a time, with
+  independent verification after each file.
+- No new binding architecture, operational or business
+  decision is made by this migration addendum.
+
+### Next Governance Action
+Complete the remaining continuity document updates.
+Verify historical-prefix preservation and exact file scope.
+Request separate approval before Git operations.
+Perform a new-chat recovery test before new development.
