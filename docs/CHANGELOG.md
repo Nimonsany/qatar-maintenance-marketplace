@@ -295,3 +295,28 @@ fresh runtime verification of every intermediate task.
 - Next action: finish documentation verification,
   then obtain separate approval for Git operations
   and complete a new-chat recovery test.
+
+
+## 2026-12-02 — DEV-070 Consolidated MVP Git Checkpoint
+
+- Work method: human operator manually edits/runs commands in VS Code; ChatGPT supplies code, security guidance, and independent review. No OpenCode/AI agent is operating on the owner host.
+- DEV-066: isolated customer HTTP request tests; existing production router remains /health plus fallback.
+- DEV-067: isolated worker matching rules based on fixture category/location/flags; flags do not certify real eligibility.
+- DEV-068: isolated booking discovery checks customer ownership before candidate lookup; nontransactional snapshot freshness remains a risk.
+- DEV-069: offline worker job-offer intent with deterministic dedup labels; no actual message dispatch, durable delivery, or notification authorization.
+- Owner-run Go 1.26.8 tests on 2026-12-02: full suite PASS (19 packages), race suite PASS (19 packages), go vet PASS, gofmt PASS.
+- Seven new Go files were untracked before DEV-070; original branch main HEAD d6c3bd68cd1bc26cda682be1df84f7e32cd46f4b.
+- DEV-063 read-only Ubuntu findings: UID 994 qmm-ipc-client / GID 971 qmm-ipc exist; lock directory root:root 0700; IPC directory root:qmm-ipc 0750; lock-file and broker-socket object inaccessible to normal user; no matching broker systemd service found.
+- DEV-063 PostgreSQL: 18.6 cluster 18/main online at port 5432, PostGIS 3.6.2 package installed; SELECT-only audit on database postgres returned no names matching qmm|maintenance|marketplace in pg_database or pg_roles. This does not establish all possible role/database aliases, nor extension enablement in a project DB.
+- Security F01–F11 remain open for live privileged broker, runtime identity, lock FD, systemd, persistence and PostgreSQL ACL; live services, privileged execution, PostgreSQL DDL and production release: NO-GO.
+- Historical approvals, original Phase 0.1 gap, and DEC-001–DEC-005 are preserved unchanged; no retrospective approval is claimed.
+- This append-only checkpoint captures offline development only. Verify actual Git commit SHA and GitHub main SHA from terminal results, not from this in-commit text.
+
+### 2026-12-02 isolated backend sequence
+- DEV-065: source review and owner-run 16/16 Go package baseline PASS.
+- DEV-066: customer booking HTTP isolation tests; owner-run 16/16 packages, race and vet PASS.
+- DEV-067: worker matching domain module; owner-run 17/17 packages, race and vet PASS.
+- DEV-068: customer-owned discovery bridge; owner-run 18/18 packages, race and vet PASS.
+- DEV-069: deterministic worker offer-intent model; owner-run 19/19 packages, race and vet PASS.
+- DEV-070: reviewed seven exact source files, approved append-only documentation/Git checkpoint; no production wiring or external notification enabled.
+- Files added: backend/internal/apiadapter/dev066_customer_flow_test.go; backend/internal/workermatching/{matching.go,matching_test.go}; backend/internal/bookingdiscovery/{bridge.go,bridge_test.go}; backend/internal/jobofferintent/{intent.go,intent_test.go}.

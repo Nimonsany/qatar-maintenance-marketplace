@@ -426,3 +426,28 @@ Read the five source-of-truth documents and treat this latest checkpoint as curr
 - After an approved continuity backup, perform the
   new-chat recovery test.
 - Do not begin DEV-058 without new explicit approval.
+
+
+## 2026-12-02 — DEV-070 Consolidated MVP Git Checkpoint
+
+- Work method: human operator manually edits/runs commands in VS Code; ChatGPT supplies code, security guidance, and independent review. No OpenCode/AI agent is operating on the owner host.
+- DEV-066: isolated customer HTTP request tests; existing production router remains /health plus fallback.
+- DEV-067: isolated worker matching rules based on fixture category/location/flags; flags do not certify real eligibility.
+- DEV-068: isolated booking discovery checks customer ownership before candidate lookup; nontransactional snapshot freshness remains a risk.
+- DEV-069: offline worker job-offer intent with deterministic dedup labels; no actual message dispatch, durable delivery, or notification authorization.
+- Owner-run Go 1.26.8 tests on 2026-12-02: full suite PASS (19 packages), race suite PASS (19 packages), go vet PASS, gofmt PASS.
+- Seven new Go files were untracked before DEV-070; original branch main HEAD d6c3bd68cd1bc26cda682be1df84f7e32cd46f4b.
+- DEV-063 read-only Ubuntu findings: UID 994 qmm-ipc-client / GID 971 qmm-ipc exist; lock directory root:root 0700; IPC directory root:qmm-ipc 0750; lock-file and broker-socket object inaccessible to normal user; no matching broker systemd service found.
+- DEV-063 PostgreSQL: 18.6 cluster 18/main online at port 5432, PostGIS 3.6.2 package installed; SELECT-only audit on database postgres returned no names matching qmm|maintenance|marketplace in pg_database or pg_roles. This does not establish all possible role/database aliases, nor extension enablement in a project DB.
+- Security F01–F11 remain open for live privileged broker, runtime identity, lock FD, systemd, persistence and PostgreSQL ACL; live services, privileged execution, PostgreSQL DDL and production release: NO-GO.
+- Historical approvals, original Phase 0.1 gap, and DEC-001–DEC-005 are preserved unchanged; no retrospective approval is claimed.
+- This append-only checkpoint captures offline development only. Verify actual Git commit SHA and GitHub main SHA from terminal results, not from this in-commit text.
+
+### New-chat recovery instructions after DEV-070
+1. Read all five authoritative documents; use this latest dated DEV-070 addendum, not an older DEV-057 current-state label.
+2. Verify Git main HEAD and origin/main on GitHub; the DEV-070 commit SHA is reported by the user's successful checkpoint batch, not embedded within itself.
+3. Confirm exactly seven DEV-066–069 Go files and five documentation files in the checkpoint commit.
+4. Re-run offline Go tests, race and vet before further application work.
+5. No public booking routes, authenticated live users, PostgreSQL-backed booking, live broker or worker messages have been enabled.
+6. F01–F11 security and release gates still NO-GO. Never auto-delete/reset incident, lock or journal records.
+7. Next proposed DEV-071: isolated job-offer lifecycle, version/cancellation/eligibility revalidation, with explicit scope approval; separate Git and infrastructure gates persist.
